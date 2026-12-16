@@ -69,4 +69,15 @@ python scripts/rodar.py         # resumo no terminal e docs/resultado.csv
 python -m pytest -q
 ```
 
-A consulta roda no DuckDB. Para PostgreSQL, troque `regexp_matches(x, p)` por `x ~* p`, `regexp_extract(x, p, 1)` por `substring(x from p)` e `interval 10 day` por `interval '10 day'`.
+A consulta roda no DuckDB.
+
+### No PostgreSQL
+
+A pasta [`sql/postgres/`](sql/postgres/) tem a mesma consulta na sintaxe do Postgres. O script de carga cria o schema `academia`, carrega os CSVs e publica a consulta como a view `academia.classificacao`:
+
+```bash
+psql -U postgres -f sql/postgres/00_carga.sql
+psql -U postgres -f sql/postgres/04_antes_depois.sql
+```
+
+O resultado é o mesmo do DuckDB, linha por linha.
