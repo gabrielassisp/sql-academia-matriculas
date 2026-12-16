@@ -1,0 +1,613 @@
+aluno_id,nome,unidade
+1,Aluno 01,Centro
+2,Aluno 02,Centro
+3,Aluno 03,Centro
+4,Aluno 04,Centro
+5,Aluno 05,Centro
+6,Aluno 06,Centro
+7,Aluno 07,Centro
+8,Aluno 08,Centro
+9,Aluno 09,Centro
+10,Aluno 10,Centro
+11,Aluno 11,Centro
+12,Aluno 12,Centro
+1000,Aluno 1000,Centro
+1001,Aluno 1001,Universitária
+1002,Aluno 1002,Universitária
+1003,Aluno 1003,Zona Sul
+1004,Aluno 1004,Zona Sul
+1005,Aluno 1005,Centro
+1006,Aluno 1006,Centro
+1007,Aluno 1007,Universitária
+1008,Aluno 1008,Zona Sul
+1009,Aluno 1009,Zona Norte
+1010,Aluno 1010,Universitária
+1011,Aluno 1011,Zona Norte
+1012,Aluno 1012,Zona Sul
+1013,Aluno 1013,Universitária
+1014,Aluno 1014,Zona Sul
+1015,Aluno 1015,Universitária
+1016,Aluno 1016,Centro
+1017,Aluno 1017,Universitária
+1018,Aluno 1018,Universitária
+1019,Aluno 1019,Centro
+1020,Aluno 1020,Universitária
+1021,Aluno 1021,Zona Sul
+1022,Aluno 1022,Universitária
+1023,Aluno 1023,Zona Sul
+1024,Aluno 1024,Shopping
+1025,Aluno 1025,Universitária
+1026,Aluno 1026,Universitária
+1027,Aluno 1027,Centro
+1028,Aluno 1028,Universitária
+1029,Aluno 1029,Centro
+1030,Aluno 1030,Zona Sul
+1031,Aluno 1031,Zona Sul
+1032,Aluno 1032,Zona Norte
+1033,Aluno 1033,Centro
+1034,Aluno 1034,Universitária
+1035,Aluno 1035,Shopping
+1036,Aluno 1036,Centro
+1037,Aluno 1037,Centro
+1038,Aluno 1038,Zona Norte
+1039,Aluno 1039,Zona Norte
+1040,Aluno 1040,Centro
+1041,Aluno 1041,Centro
+1042,Aluno 1042,Universitária
+1043,Aluno 1043,Zona Norte
+1044,Aluno 1044,Zona Norte
+1045,Aluno 1045,Shopping
+1046,Aluno 1046,Zona Sul
+1047,Aluno 1047,Zona Sul
+1048,Aluno 1048,Universitária
+1049,Aluno 1049,Zona Sul
+1050,Aluno 1050,Universitária
+1051,Aluno 1051,Shopping
+1052,Aluno 1052,Zona Sul
+1053,Aluno 1053,Centro
+1054,Aluno 1054,Centro
+1055,Aluno 1055,Zona Sul
+1056,Aluno 1056,Zona Sul
+1057,Aluno 1057,Shopping
+1058,Aluno 1058,Shopping
+1059,Aluno 1059,Zona Sul
+1060,Aluno 1060,Zona Norte
+1061,Aluno 1061,Zona Norte
+1062,Aluno 1062,Universitária
+1063,Aluno 1063,Shopping
+1064,Aluno 1064,Zona Norte
+1065,Aluno 1065,Centro
+1066,Aluno 1066,Universitária
+1067,Aluno 1067,Universitária
+1068,Aluno 1068,Zona Norte
+1069,Aluno 1069,Shopping
+1070,Aluno 1070,Zona Sul
+1071,Aluno 1071,Zona Sul
+1072,Aluno 1072,Shopping
+1073,Aluno 1073,Shopping
+1074,Aluno 1074,Universitária
+1075,Aluno 1075,Universitária
+1076,Aluno 1076,Zona Sul
+1077,Aluno 1077,Zona Sul
+1078,Aluno 1078,Zona Norte
+1079,Aluno 1079,Zona Sul
+1080,Aluno 1080,Zona Sul
+1081,Aluno 1081,Shopping
+1082,Aluno 1082,Universitária
+1083,Aluno 1083,Shopping
+1084,Aluno 1084,Zona Sul
+1085,Aluno 1085,Universitária
+1086,Aluno 1086,Zona Sul
+1087,Aluno 1087,Shopping
+1088,Aluno 1088,Shopping
+1089,Aluno 1089,Centro
+1090,Aluno 1090,Zona Sul
+1091,Aluno 1091,Shopping
+1092,Aluno 1092,Zona Sul
+1093,Aluno 1093,Shopping
+1094,Aluno 1094,Zona Norte
+1095,Aluno 1095,Zona Norte
+1096,Aluno 1096,Zona Norte
+1097,Aluno 1097,Universitária
+1098,Aluno 1098,Shopping
+1099,Aluno 1099,Centro
+1100,Aluno 1100,Zona Norte
+1101,Aluno 1101,Zona Norte
+1102,Aluno 1102,Centro
+1103,Aluno 1103,Shopping
+1104,Aluno 1104,Zona Norte
+1105,Aluno 1105,Universitária
+1106,Aluno 1106,Centro
+1107,Aluno 1107,Shopping
+1108,Aluno 1108,Centro
+1109,Aluno 1109,Zona Norte
+1110,Aluno 1110,Shopping
+1111,Aluno 1111,Zona Norte
+1112,Aluno 1112,Shopping
+1113,Aluno 1113,Centro
+1114,Aluno 1114,Universitária
+1115,Aluno 1115,Centro
+1116,Aluno 1116,Zona Sul
+1117,Aluno 1117,Zona Norte
+1118,Aluno 1118,Centro
+1119,Aluno 1119,Zona Sul
+1120,Aluno 1120,Universitária
+1121,Aluno 1121,Shopping
+1122,Aluno 1122,Shopping
+1123,Aluno 1123,Zona Norte
+1124,Aluno 1124,Zona Norte
+1125,Aluno 1125,Shopping
+1126,Aluno 1126,Shopping
+1127,Aluno 1127,Shopping
+1128,Aluno 1128,Universitária
+1129,Aluno 1129,Shopping
+1130,Aluno 1130,Centro
+1131,Aluno 1131,Zona Norte
+1132,Aluno 1132,Shopping
+1133,Aluno 1133,Shopping
+1134,Aluno 1134,Zona Sul
+1135,Aluno 1135,Universitária
+1136,Aluno 1136,Zona Sul
+1137,Aluno 1137,Shopping
+1138,Aluno 1138,Zona Sul
+1139,Aluno 1139,Shopping
+1140,Aluno 1140,Zona Sul
+1141,Aluno 1141,Centro
+1142,Aluno 1142,Centro
+1143,Aluno 1143,Centro
+1144,Aluno 1144,Shopping
+1145,Aluno 1145,Zona Sul
+1146,Aluno 1146,Shopping
+1147,Aluno 1147,Centro
+1148,Aluno 1148,Universitária
+1149,Aluno 1149,Shopping
+1150,Aluno 1150,Shopping
+1151,Aluno 1151,Shopping
+1152,Aluno 1152,Universitária
+1153,Aluno 1153,Zona Sul
+1154,Aluno 1154,Universitária
+1155,Aluno 1155,Centro
+1156,Aluno 1156,Zona Sul
+1157,Aluno 1157,Centro
+1158,Aluno 1158,Zona Sul
+1159,Aluno 1159,Zona Sul
+1160,Aluno 1160,Zona Sul
+1161,Aluno 1161,Centro
+1162,Aluno 1162,Centro
+1163,Aluno 1163,Universitária
+1164,Aluno 1164,Shopping
+1165,Aluno 1165,Centro
+1166,Aluno 1166,Centro
+1167,Aluno 1167,Universitária
+1168,Aluno 1168,Shopping
+1169,Aluno 1169,Centro
+1170,Aluno 1170,Universitária
+1171,Aluno 1171,Shopping
+1172,Aluno 1172,Centro
+1173,Aluno 1173,Universitária
+1174,Aluno 1174,Universitária
+1175,Aluno 1175,Centro
+1176,Aluno 1176,Centro
+1177,Aluno 1177,Centro
+1178,Aluno 1178,Universitária
+1179,Aluno 1179,Shopping
+1180,Aluno 1180,Zona Norte
+1181,Aluno 1181,Shopping
+1182,Aluno 1182,Centro
+1183,Aluno 1183,Shopping
+1184,Aluno 1184,Zona Norte
+1185,Aluno 1185,Centro
+1186,Aluno 1186,Universitária
+1187,Aluno 1187,Shopping
+1188,Aluno 1188,Zona Norte
+1189,Aluno 1189,Shopping
+1190,Aluno 1190,Zona Norte
+1191,Aluno 1191,Universitária
+1192,Aluno 1192,Zona Norte
+1193,Aluno 1193,Centro
+1194,Aluno 1194,Shopping
+1195,Aluno 1195,Universitária
+1196,Aluno 1196,Centro
+1197,Aluno 1197,Zona Norte
+1198,Aluno 1198,Universitária
+1199,Aluno 1199,Centro
+1200,Aluno 1200,Zona Norte
+1201,Aluno 1201,Shopping
+1202,Aluno 1202,Centro
+1203,Aluno 1203,Shopping
+1204,Aluno 1204,Zona Norte
+1205,Aluno 1205,Universitária
+1206,Aluno 1206,Zona Sul
+1207,Aluno 1207,Zona Norte
+1208,Aluno 1208,Zona Sul
+1209,Aluno 1209,Shopping
+1210,Aluno 1210,Zona Norte
+1211,Aluno 1211,Universitária
+1212,Aluno 1212,Centro
+1213,Aluno 1213,Shopping
+1214,Aluno 1214,Zona Norte
+1215,Aluno 1215,Centro
+1216,Aluno 1216,Zona Sul
+1217,Aluno 1217,Zona Norte
+1218,Aluno 1218,Zona Norte
+1219,Aluno 1219,Universitária
+1220,Aluno 1220,Zona Norte
+1221,Aluno 1221,Zona Norte
+1222,Aluno 1222,Universitária
+1223,Aluno 1223,Zona Sul
+1224,Aluno 1224,Universitária
+1225,Aluno 1225,Shopping
+1226,Aluno 1226,Universitária
+1227,Aluno 1227,Zona Norte
+1228,Aluno 1228,Shopping
+1229,Aluno 1229,Zona Sul
+1230,Aluno 1230,Universitária
+1231,Aluno 1231,Zona Sul
+1232,Aluno 1232,Zona Norte
+1233,Aluno 1233,Centro
+1234,Aluno 1234,Zona Sul
+1235,Aluno 1235,Shopping
+1236,Aluno 1236,Zona Sul
+1237,Aluno 1237,Zona Norte
+1238,Aluno 1238,Centro
+1239,Aluno 1239,Zona Sul
+1240,Aluno 1240,Zona Sul
+1241,Aluno 1241,Shopping
+1242,Aluno 1242,Zona Norte
+1243,Aluno 1243,Zona Sul
+1244,Aluno 1244,Shopping
+1245,Aluno 1245,Centro
+1246,Aluno 1246,Universitária
+1247,Aluno 1247,Centro
+1248,Aluno 1248,Shopping
+1249,Aluno 1249,Universitária
+1250,Aluno 1250,Universitária
+1251,Aluno 1251,Zona Norte
+1252,Aluno 1252,Shopping
+1253,Aluno 1253,Zona Norte
+1254,Aluno 1254,Shopping
+1255,Aluno 1255,Zona Sul
+1256,Aluno 1256,Zona Norte
+1257,Aluno 1257,Zona Norte
+1258,Aluno 1258,Shopping
+1259,Aluno 1259,Shopping
+1260,Aluno 1260,Shopping
+1261,Aluno 1261,Zona Sul
+1262,Aluno 1262,Centro
+1263,Aluno 1263,Centro
+1264,Aluno 1264,Universitária
+1265,Aluno 1265,Centro
+1266,Aluno 1266,Shopping
+1267,Aluno 1267,Shopping
+1268,Aluno 1268,Universitária
+1269,Aluno 1269,Zona Norte
+1270,Aluno 1270,Centro
+1271,Aluno 1271,Universitária
+1272,Aluno 1272,Zona Sul
+1273,Aluno 1273,Centro
+1274,Aluno 1274,Universitária
+1275,Aluno 1275,Shopping
+1276,Aluno 1276,Centro
+1277,Aluno 1277,Zona Norte
+1278,Aluno 1278,Zona Norte
+1279,Aluno 1279,Universitária
+1280,Aluno 1280,Universitária
+1281,Aluno 1281,Shopping
+1282,Aluno 1282,Zona Sul
+1283,Aluno 1283,Zona Norte
+1284,Aluno 1284,Zona Norte
+1285,Aluno 1285,Zona Norte
+1286,Aluno 1286,Universitária
+1287,Aluno 1287,Zona Norte
+1288,Aluno 1288,Universitária
+1289,Aluno 1289,Universitária
+1290,Aluno 1290,Zona Sul
+1291,Aluno 1291,Universitária
+1292,Aluno 1292,Zona Norte
+1293,Aluno 1293,Universitária
+1294,Aluno 1294,Zona Sul
+1295,Aluno 1295,Centro
+1296,Aluno 1296,Zona Norte
+1297,Aluno 1297,Centro
+1298,Aluno 1298,Universitária
+1299,Aluno 1299,Zona Norte
+1300,Aluno 1300,Zona Sul
+1301,Aluno 1301,Zona Norte
+1302,Aluno 1302,Universitária
+1303,Aluno 1303,Zona Norte
+1304,Aluno 1304,Zona Norte
+1305,Aluno 1305,Zona Sul
+1306,Aluno 1306,Zona Sul
+1307,Aluno 1307,Centro
+1308,Aluno 1308,Shopping
+1309,Aluno 1309,Centro
+1310,Aluno 1310,Zona Sul
+1311,Aluno 1311,Zona Norte
+1312,Aluno 1312,Zona Norte
+1313,Aluno 1313,Universitária
+1314,Aluno 1314,Zona Norte
+1315,Aluno 1315,Zona Sul
+1316,Aluno 1316,Centro
+1317,Aluno 1317,Zona Sul
+1318,Aluno 1318,Zona Norte
+1319,Aluno 1319,Zona Norte
+1320,Aluno 1320,Zona Norte
+1321,Aluno 1321,Shopping
+1322,Aluno 1322,Universitária
+1323,Aluno 1323,Universitária
+1324,Aluno 1324,Zona Sul
+1325,Aluno 1325,Shopping
+1326,Aluno 1326,Shopping
+1327,Aluno 1327,Zona Sul
+1328,Aluno 1328,Centro
+1329,Aluno 1329,Zona Norte
+1330,Aluno 1330,Universitária
+1331,Aluno 1331,Universitária
+1332,Aluno 1332,Centro
+1333,Aluno 1333,Zona Sul
+1334,Aluno 1334,Centro
+1335,Aluno 1335,Centro
+1336,Aluno 1336,Zona Sul
+1337,Aluno 1337,Zona Sul
+1338,Aluno 1338,Zona Sul
+1339,Aluno 1339,Zona Norte
+1340,Aluno 1340,Universitária
+1341,Aluno 1341,Universitária
+1342,Aluno 1342,Universitária
+1343,Aluno 1343,Shopping
+1344,Aluno 1344,Centro
+1345,Aluno 1345,Centro
+1346,Aluno 1346,Centro
+1347,Aluno 1347,Shopping
+1348,Aluno 1348,Centro
+1349,Aluno 1349,Zona Sul
+1350,Aluno 1350,Zona Norte
+1351,Aluno 1351,Zona Norte
+1352,Aluno 1352,Zona Sul
+1353,Aluno 1353,Zona Norte
+1354,Aluno 1354,Shopping
+1355,Aluno 1355,Shopping
+1356,Aluno 1356,Zona Sul
+1357,Aluno 1357,Centro
+1358,Aluno 1358,Centro
+1359,Aluno 1359,Shopping
+1360,Aluno 1360,Universitária
+1361,Aluno 1361,Zona Sul
+1362,Aluno 1362,Zona Norte
+1363,Aluno 1363,Zona Sul
+1364,Aluno 1364,Centro
+1365,Aluno 1365,Centro
+1366,Aluno 1366,Universitária
+1367,Aluno 1367,Zona Norte
+1368,Aluno 1368,Zona Sul
+1369,Aluno 1369,Centro
+1370,Aluno 1370,Shopping
+1371,Aluno 1371,Zona Norte
+1372,Aluno 1372,Universitária
+1373,Aluno 1373,Zona Norte
+1374,Aluno 1374,Centro
+1375,Aluno 1375,Zona Norte
+1376,Aluno 1376,Zona Norte
+1377,Aluno 1377,Zona Norte
+1378,Aluno 1378,Centro
+1379,Aluno 1379,Shopping
+1380,Aluno 1380,Universitária
+1381,Aluno 1381,Zona Norte
+1382,Aluno 1382,Shopping
+1383,Aluno 1383,Universitária
+1384,Aluno 1384,Zona Norte
+1385,Aluno 1385,Universitária
+1386,Aluno 1386,Zona Norte
+1387,Aluno 1387,Universitária
+1388,Aluno 1388,Universitária
+1389,Aluno 1389,Shopping
+1390,Aluno 1390,Zona Sul
+1391,Aluno 1391,Shopping
+1392,Aluno 1392,Universitária
+1393,Aluno 1393,Zona Norte
+1394,Aluno 1394,Centro
+1395,Aluno 1395,Shopping
+1396,Aluno 1396,Zona Norte
+1397,Aluno 1397,Zona Norte
+1398,Aluno 1398,Shopping
+1399,Aluno 1399,Centro
+1400,Aluno 1400,Zona Sul
+1401,Aluno 1401,Zona Sul
+1402,Aluno 1402,Centro
+1403,Aluno 1403,Zona Sul
+1404,Aluno 1404,Zona Norte
+1405,Aluno 1405,Universitária
+1406,Aluno 1406,Zona Norte
+1407,Aluno 1407,Zona Norte
+1408,Aluno 1408,Universitária
+1409,Aluno 1409,Shopping
+1410,Aluno 1410,Shopping
+1411,Aluno 1411,Zona Norte
+1412,Aluno 1412,Shopping
+1413,Aluno 1413,Centro
+1414,Aluno 1414,Zona Sul
+1415,Aluno 1415,Universitária
+1416,Aluno 1416,Universitária
+1417,Aluno 1417,Centro
+1418,Aluno 1418,Centro
+1419,Aluno 1419,Universitária
+1420,Aluno 1420,Universitária
+1421,Aluno 1421,Universitária
+1422,Aluno 1422,Centro
+1423,Aluno 1423,Zona Sul
+1424,Aluno 1424,Shopping
+1425,Aluno 1425,Universitária
+1426,Aluno 1426,Zona Norte
+1427,Aluno 1427,Zona Norte
+1428,Aluno 1428,Zona Norte
+1429,Aluno 1429,Zona Norte
+1430,Aluno 1430,Centro
+1431,Aluno 1431,Zona Sul
+1432,Aluno 1432,Centro
+1433,Aluno 1433,Centro
+1434,Aluno 1434,Centro
+1435,Aluno 1435,Universitária
+1436,Aluno 1436,Zona Norte
+1437,Aluno 1437,Zona Sul
+1438,Aluno 1438,Zona Norte
+1439,Aluno 1439,Zona Sul
+1440,Aluno 1440,Universitária
+1441,Aluno 1441,Zona Norte
+1442,Aluno 1442,Zona Sul
+1443,Aluno 1443,Zona Norte
+1444,Aluno 1444,Centro
+1445,Aluno 1445,Universitária
+1446,Aluno 1446,Zona Norte
+1447,Aluno 1447,Centro
+1448,Aluno 1448,Shopping
+1449,Aluno 1449,Zona Norte
+1450,Aluno 1450,Universitária
+1451,Aluno 1451,Zona Sul
+1452,Aluno 1452,Zona Norte
+1453,Aluno 1453,Centro
+1454,Aluno 1454,Zona Sul
+1455,Aluno 1455,Centro
+1456,Aluno 1456,Universitária
+1457,Aluno 1457,Universitária
+1458,Aluno 1458,Zona Sul
+1459,Aluno 1459,Centro
+1460,Aluno 1460,Universitária
+1461,Aluno 1461,Zona Norte
+1462,Aluno 1462,Zona Sul
+1463,Aluno 1463,Zona Norte
+1464,Aluno 1464,Universitária
+1465,Aluno 1465,Zona Sul
+1466,Aluno 1466,Shopping
+1467,Aluno 1467,Shopping
+1468,Aluno 1468,Centro
+1469,Aluno 1469,Shopping
+1470,Aluno 1470,Centro
+1471,Aluno 1471,Zona Norte
+1472,Aluno 1472,Zona Sul
+1473,Aluno 1473,Zona Sul
+1474,Aluno 1474,Zona Sul
+1475,Aluno 1475,Zona Norte
+1476,Aluno 1476,Zona Norte
+1477,Aluno 1477,Centro
+1478,Aluno 1478,Shopping
+1479,Aluno 1479,Zona Sul
+1480,Aluno 1480,Universitária
+1481,Aluno 1481,Centro
+1482,Aluno 1482,Centro
+1483,Aluno 1483,Shopping
+1484,Aluno 1484,Zona Norte
+1485,Aluno 1485,Zona Norte
+1486,Aluno 1486,Zona Norte
+1487,Aluno 1487,Zona Norte
+1488,Aluno 1488,Zona Sul
+1489,Aluno 1489,Universitária
+1490,Aluno 1490,Zona Norte
+1491,Aluno 1491,Zona Sul
+1492,Aluno 1492,Zona Sul
+1493,Aluno 1493,Zona Norte
+1494,Aluno 1494,Universitária
+1495,Aluno 1495,Universitária
+1496,Aluno 1496,Zona Sul
+1497,Aluno 1497,Universitária
+1498,Aluno 1498,Zona Sul
+1499,Aluno 1499,Universitária
+1500,Aluno 1500,Shopping
+1501,Aluno 1501,Universitária
+1502,Aluno 1502,Universitária
+1503,Aluno 1503,Shopping
+1504,Aluno 1504,Zona Sul
+1505,Aluno 1505,Shopping
+1506,Aluno 1506,Zona Norte
+1507,Aluno 1507,Zona Sul
+1508,Aluno 1508,Shopping
+1509,Aluno 1509,Centro
+1510,Aluno 1510,Zona Sul
+1511,Aluno 1511,Centro
+1512,Aluno 1512,Universitária
+1513,Aluno 1513,Shopping
+1514,Aluno 1514,Centro
+1515,Aluno 1515,Zona Sul
+1516,Aluno 1516,Shopping
+1517,Aluno 1517,Centro
+1518,Aluno 1518,Centro
+1519,Aluno 1519,Shopping
+1520,Aluno 1520,Universitária
+1521,Aluno 1521,Universitária
+1522,Aluno 1522,Shopping
+1523,Aluno 1523,Zona Sul
+1524,Aluno 1524,Universitária
+1525,Aluno 1525,Universitária
+1526,Aluno 1526,Centro
+1527,Aluno 1527,Centro
+1528,Aluno 1528,Shopping
+1529,Aluno 1529,Zona Norte
+1530,Aluno 1530,Shopping
+1531,Aluno 1531,Zona Norte
+1532,Aluno 1532,Centro
+1533,Aluno 1533,Zona Norte
+1534,Aluno 1534,Shopping
+1535,Aluno 1535,Centro
+1536,Aluno 1536,Zona Sul
+1537,Aluno 1537,Shopping
+1538,Aluno 1538,Zona Norte
+1539,Aluno 1539,Zona Norte
+1540,Aluno 1540,Universitária
+1541,Aluno 1541,Shopping
+1542,Aluno 1542,Shopping
+1543,Aluno 1543,Zona Norte
+1544,Aluno 1544,Zona Norte
+1545,Aluno 1545,Universitária
+1546,Aluno 1546,Zona Norte
+1547,Aluno 1547,Zona Norte
+1548,Aluno 1548,Zona Sul
+1549,Aluno 1549,Shopping
+1550,Aluno 1550,Universitária
+1551,Aluno 1551,Zona Sul
+1552,Aluno 1552,Zona Norte
+1553,Aluno 1553,Centro
+1554,Aluno 1554,Zona Norte
+1555,Aluno 1555,Universitária
+1556,Aluno 1556,Universitária
+1557,Aluno 1557,Zona Norte
+1558,Aluno 1558,Centro
+1559,Aluno 1559,Centro
+1560,Aluno 1560,Shopping
+1561,Aluno 1561,Shopping
+1562,Aluno 1562,Zona Norte
+1563,Aluno 1563,Zona Sul
+1564,Aluno 1564,Zona Sul
+1565,Aluno 1565,Shopping
+1566,Aluno 1566,Shopping
+1567,Aluno 1567,Universitária
+1568,Aluno 1568,Shopping
+1569,Aluno 1569,Centro
+1570,Aluno 1570,Centro
+1571,Aluno 1571,Zona Sul
+1572,Aluno 1572,Universitária
+1573,Aluno 1573,Universitária
+1574,Aluno 1574,Universitária
+1575,Aluno 1575,Zona Norte
+1576,Aluno 1576,Zona Norte
+1577,Aluno 1577,Centro
+1578,Aluno 1578,Zona Norte
+1579,Aluno 1579,Shopping
+1580,Aluno 1580,Zona Sul
+1581,Aluno 1581,Centro
+1582,Aluno 1582,Centro
+1583,Aluno 1583,Universitária
+1584,Aluno 1584,Zona Norte
+1585,Aluno 1585,Centro
+1586,Aluno 1586,Universitária
+1587,Aluno 1587,Zona Norte
+1588,Aluno 1588,Universitária
+1589,Aluno 1589,Shopping
+1590,Aluno 1590,Zona Sul
+1591,Aluno 1591,Shopping
+1592,Aluno 1592,Shopping
+1593,Aluno 1593,Universitária
+1594,Aluno 1594,Shopping
+1595,Aluno 1595,Zona Norte
+1596,Aluno 1596,Shopping
+1597,Aluno 1597,Zona Norte
+1598,Aluno 1598,Centro
+1599,Aluno 1599,Centro

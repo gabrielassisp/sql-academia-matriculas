@@ -1,0 +1,41 @@
+evento_id,aluno_id,usuario_id,ocorrido_em,descricao
+1,7,1,2024-11-30 10:00:00,Matrícula #107 cancelada por inadimplência
+2,7,1,2025-04-08 14:02:00,Cadastro reativado automaticamente: nova matrícula registrada
+3,7,5,2025-04-08 14:02:01,Nova matrícula #108 registrada na recepção
+4,8,2,2025-05-02 08:00:00,Transferência de unidade: Centro para Zona Sul
+5,8,1,2025-05-02 08:01:00,Cadastro reativado automaticamente: nova matrícula registrada
+6,8,2,2025-05-02 08:01:01,Nova matrícula #110 registrada na recepção
+7,9,4,2025-06-09 16:00:00,Cancelamento da matrícula #111 revertido pela retenção
+8,9,4,2025-06-10 11:00:00,Matrícula #111 trocada pela matrícula #112
+9,10,4,2025-06-01 09:00:00,Cancelamento da matrícula #113 revertido pela retenção
+10,10,4,2025-06-15 09:00:00,Matrícula #113 trocada pela matrícula #114
+11,11,5,2025-07-03 18:00:00,Cancelamento da matrícula #115 revertido pela retenção
+12,11,5,2025-07-04 10:20:00,Matrícula #115 renovada antes do vencimento por 12 meses
+13,12,2,2025-08-05 09:00:00,Cancelamento da matrícula #116 revertido pela retenção
+14,12,2,2025-08-05 09:10:00,Matrícula #116 renovada antes do vencimento por 12 meses
+15,1069,4,2025-12-14 10:00:00,Cancelamento da matrícula #1069 revertido pela retenção
+16,1069,4,2025-12-15 10:00:00,Matrícula #1069 trocada pela matrícula #5069
+17,1178,5,2025-05-16 10:00:00,Cancelamento da matrícula #1178 revertido pela retenção
+18,1178,5,2025-05-19 10:00:00,Matrícula #1178 trocada pela matrícula #5178
+19,1183,4,2025-09-12 10:00:00,Cancelamento da matrícula #1183 revertido pela retenção
+20,1183,4,2025-09-26 10:00:00,Matrícula #1183 trocada pela matrícula #5183
+21,1260,2,2025-04-29 10:00:00,Cancelamento da matrícula #1260 revertido pela retenção
+22,1260,2,2025-05-02 10:00:00,Matrícula #1260 trocada pela matrícula #5260
+23,1277,5,2025-06-24 10:00:00,Cancelamento da matrícula #1277 revertido pela retenção
+24,1277,5,2025-06-25 10:00:00,Matrícula #1277 trocada pela matrícula #5277
+25,1446,3,2025-10-10 10:00:00,Cancelamento da matrícula #1446 revertido pela retenção
+26,1446,3,2025-10-11 10:00:00,Matrícula #1446 trocada pela matrícula #5446
+27,1496,3,2025-06-29 10:00:00,Cancelamento da matrícula #1496 revertido pela retenção
+28,1496,3,2025-06-30 10:00:00,Matrícula #1496 trocada pela matrícula #5496
+29,1497,4,2025-08-23 10:00:00,Cancelamento da matrícula #1497 revertido pela retenção
+30,1497,4,2025-08-24 10:00:00,Matrícula #1497 trocada pela matrícula #5497
+31,1511,3,2025-08-13 10:00:00,Cancelamento da matrícula #1511 revertido pela retenção
+32,1511,3,2025-08-16 10:00:00,Matrícula #1511 trocada pela matrícula #5511
+33,1518,4,2025-05-21 10:00:00,Cancelamento da matrícula #1518 revertido pela retenção
+34,1518,4,2025-06-04 10:00:00,Matrícula #1518 trocada pela matrícula #5518
+35,1520,2,2025-12-31 10:00:00,Cancelamento da matrícula #1520 revertido pela retenção
+36,1520,2,2026-01-14 10:00:00,Matrícula #1520 trocada pela matrícula #5520
+37,1580,4,2026-04-07 10:00:00,Cancelamento da matrícula #1580 revertido pela retenção
+38,1580,4,2026-04-08 10:00:00,Matrícula #1580 trocada pela matrícula #5580
+39,1586,3,2025-12-09 10:00:00,Cancelamento da matrícula #1586 revertido pela retenção
+40,1586,3,2025-12-12 10:00:00,Matrícula #1586 trocada pela matrícula #5586
