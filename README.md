@@ -30,6 +30,10 @@ O passo 4 troca a forma mais comum de fazer isso, que é encadear `not in (selec
 
 ## Antes e depois
 
+Rodando no PostgreSQL pelo DBeaver: à esquerda, o log como o sistema grava; à direita, o que a consulta decide para cada troca de plano.
+
+![Antes e depois da consulta no DBeaver](docs/antes-depois.png)
+
 Aluno 9, como está no log:
 
 | evento | ocorrido em | descrição |
