@@ -1364,13 +1364,11 @@ insert into eventos (evento_id, aluno_id, usuario_id, ocorrido_em, descricao) va
 -- Gerado a partir de sql/postgres/02_classificacao.sql (sem o order by final).
 create view academia.classificacao as
 with
-
 consultor_valido as (
     select consultor_id, nome
     from consultores
     where not conta_sistema
 ),
-
 -- O log é texto livre: extrai o tipo do evento e os números de matrícula citados.
 evento as (
     select
@@ -1387,7 +1385,6 @@ evento as (
         cast(substring(descricao from 'pela matrícula #(\d+)') as integer) as matricula_destino
     from eventos e
 ),
-
 -- Eventos anteriores do mesmo aluno, na ordem em que o sistema gravou.
 evento_seq as (
     select
@@ -1398,7 +1395,6 @@ evento_seq as (
     from evento
     window w as (partition by aluno_id order by evento_id)
 ),
-
 matricula_nova as (
     select
         c.matricula_id,
@@ -1416,7 +1412,6 @@ matricula_nova as (
              and c.motivo_cancelamento not in ('desistencia', 'erro_cadastro'))
       )
 ),
-
 retorno_aluno as (
     select
         s.matricula_citada                                 as matricula_id,
@@ -1433,7 +1428,6 @@ retorno_aluno as (
       and coalesce(s.tipo_antes_do_anterior, '') <> 'transferencia_unidade'
       and c.status = 'ativa'
 ),
-
 recuperacao_troca_plano as (
     select
         m.matricula_destino                                as matricula_id,
@@ -1453,7 +1447,6 @@ recuperacao_troca_plano as (
     where r.tipo = 'cancelamento_revertido'
       and c.status = 'ativa'
 ),
-
 recuperacao_renovacao as (
     select
         n.matricula_citada                                 as matricula_id,
@@ -1473,14 +1466,12 @@ recuperacao_renovacao as (
     where r.tipo = 'cancelamento_revertido'
       and c.status = 'ativa'
 ),
-
 candidatos as (
     select * from matricula_nova
     union all select * from retorno_aluno
     union all select * from recuperacao_troca_plano
     union all select * from recuperacao_renovacao
 ),
-
 -- Uma linha por matrícula: fica a regra de maior prioridade.
 classificado as (
     select
@@ -1488,7 +1479,6 @@ classificado as (
         row_number() over (partition by matricula_id order by prioridade, data_referencia) as ordem
     from candidatos
 )
-
 select
     k.matricula_id,
     k.classificacao,

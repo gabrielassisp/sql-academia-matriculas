@@ -35,7 +35,9 @@ def main() -> None:
         for i in range(1, len(linhas), 200):
             valores = ",\n".join("(" + ", ".join(literal(v) for v in r) + ")" for r in linhas[i:i + 200])
             out.append(f"insert into {tabela} ({colunas}) values\n{valores};\n")
-    out.append((RAIZ / "sql" / "postgres" / "03_view.sql").read_text(encoding="utf-8"))
+    # O DBeaver trata linha em branco como fim de comando: a view vai sem linhas vazias.
+    view = (RAIZ / "sql" / "postgres" / "03_view.sql").read_text(encoding="utf-8")
+    out.append("\n".join(linha for linha in view.splitlines() if linha.strip()) + "\n")
     (RAIZ / "sql" / "postgres" / "carga_dbeaver.sql").write_text("\n".join(out), encoding="utf-8")
 
 
