@@ -80,4 +80,6 @@ psql -U postgres -f sql/postgres/00_carga.sql
 psql -U postgres -f sql/postgres/04_antes_depois.sql
 ```
 
+Sem acesso ao `psql`, abra [`sql/postgres/carga_dbeaver.sql`](sql/postgres/carga_dbeaver.sql) no DBeaver (ou em outro cliente) e execute o script inteiro. Ele traz o schema, os dados em `insert` e a view.
+
 O resultado é o mesmo do DuckDB, linha por linha.
