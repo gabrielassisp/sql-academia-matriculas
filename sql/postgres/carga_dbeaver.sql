@@ -4,36 +4,35 @@
 
 drop schema if exists academia cascade;
 create schema academia;
-set search_path to academia;
 
 -- Rede de academias fictícia "Academia Ritmo".
 -- As matrículas guardam o estado atual; o log de eventos guarda o que aconteceu
 -- em texto livre, do jeito que muitos sistemas de gestão gravam (por isso o regex mais adiante).
 
-create table consultores (
+create table academia.consultores (
     consultor_id  integer primary key,
     nome          varchar not null,
     conta_sistema boolean not null default false   -- app e totem de autoatendimento, não contam como consultor
 );
 
-create table alunos (
+create table academia.alunos (
     aluno_id integer primary key,
     nome     varchar not null,
     unidade  varchar not null
 );
 
-create table planos (
+create table academia.planos (
     plano_id integer primary key,
     nome     varchar not null,
     valor    decimal(10, 2) not null
 );
 
-create table matriculas (
+create table academia.matriculas (
     matricula_id          integer primary key,
-    aluno_id              integer not null references alunos,
-    plano_id              integer not null references planos,
+    aluno_id              integer not null references academia.alunos,
+    plano_id              integer not null references academia.planos,
     matricula_anterior_id integer,                 -- preenchido em troca de plano
-    consultor_id          integer references consultores,
+    consultor_id          integer references academia.consultores,
     origem                varchar not null,        -- 'nova' | 'troca_plano'
     status                varchar not null,        -- 'ativa' | 'aguardando_pagamento' | 'cancelada'
     motivo_cancelamento   varchar,                 -- 'inadimplencia' | 'desistencia' | 'erro_cadastro' | 'mudanca_cidade'
@@ -42,22 +41,22 @@ create table matriculas (
     data_cancelamento     date
 );
 
-create table eventos (
+create table academia.eventos (
     evento_id   integer primary key,               -- crescente na ordem em que foi gravado
-    aluno_id    integer not null references alunos,
-    usuario_id  integer references consultores,
+    aluno_id    integer not null references academia.alunos,
+    usuario_id  integer references academia.consultores,
     ocorrido_em timestamp not null,
     descricao   varchar not null                   -- texto livre gerado pelo sistema
 );
 
-insert into consultores (consultor_id, nome, conta_sistema) values
+insert into academia.consultores (consultor_id, nome, conta_sistema) values
 (1, 'App / totem', true),
 (2, 'Ana Ribeiro', false),
 (3, 'Bruno Costa', false),
 (4, 'Carla Mendes', false),
 (5, 'Diego Alves', false);
 
-insert into alunos (aluno_id, nome, unidade) values
+insert into academia.alunos (aluno_id, nome, unidade) values
 (1, 'Aluno 01', 'Centro'),
 (2, 'Aluno 02', 'Centro'),
 (3, 'Aluno 03', 'Centro'),
@@ -259,7 +258,7 @@ insert into alunos (aluno_id, nome, unidade) values
 (1186, 'Aluno 1186', 'Universitária'),
 (1187, 'Aluno 1187', 'Shopping');
 
-insert into alunos (aluno_id, nome, unidade) values
+insert into academia.alunos (aluno_id, nome, unidade) values
 (1188, 'Aluno 1188', 'Zona Norte'),
 (1189, 'Aluno 1189', 'Shopping'),
 (1190, 'Aluno 1190', 'Zona Norte'),
@@ -461,7 +460,7 @@ insert into alunos (aluno_id, nome, unidade) values
 (1386, 'Aluno 1386', 'Zona Norte'),
 (1387, 'Aluno 1387', 'Universitária');
 
-insert into alunos (aluno_id, nome, unidade) values
+insert into academia.alunos (aluno_id, nome, unidade) values
 (1388, 'Aluno 1388', 'Universitária'),
 (1389, 'Aluno 1389', 'Shopping'),
 (1390, 'Aluno 1390', 'Zona Sul'),
@@ -663,7 +662,7 @@ insert into alunos (aluno_id, nome, unidade) values
 (1586, 'Aluno 1586', 'Universitária'),
 (1587, 'Aluno 1587', 'Zona Norte');
 
-insert into alunos (aluno_id, nome, unidade) values
+insert into academia.alunos (aluno_id, nome, unidade) values
 (1588, 'Aluno 1588', 'Universitária'),
 (1589, 'Aluno 1589', 'Shopping'),
 (1590, 'Aluno 1590', 'Zona Sul'),
@@ -677,12 +676,12 @@ insert into alunos (aluno_id, nome, unidade) values
 (1598, 'Aluno 1598', 'Centro'),
 (1599, 'Aluno 1599', 'Centro');
 
-insert into planos (plano_id, nome, valor) values
+insert into academia.planos (plano_id, nome, valor) values
 (1, 'Mensal', 119.9),
 (2, 'Trimestral', 99.9),
 (3, 'Anual', 79.9);
 
-insert into matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id, consultor_id, origem, status, motivo_cancelamento, data_matricula, data_inicio, data_cancelamento) values
+insert into academia.matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id, consultor_id, origem, status, motivo_cancelamento, data_matricula, data_inicio, data_cancelamento) values
 (101, 1, 2, null, 2, 'nova', 'ativa', null, '2025-03-01', '2025-03-03', null),
 (102, 2, 1, null, 3, 'nova', 'aguardando_pagamento', null, '2025-03-10', null, null),
 (103, 3, 1, null, 2, 'nova', 'cancelada', 'inadimplencia', '2025-03-01', '2025-03-01', '2025-03-06'),
@@ -884,7 +883,7 @@ insert into matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id,
 (1180, 1180, 1, null, 2, 'nova', 'ativa', null, '2025-11-08', '2025-11-10', null),
 (1181, 1181, 1, null, 3, 'nova', 'ativa', null, '2025-11-02', '2025-11-02', null);
 
-insert into matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id, consultor_id, origem, status, motivo_cancelamento, data_matricula, data_inicio, data_cancelamento) values
+insert into academia.matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id, consultor_id, origem, status, motivo_cancelamento, data_matricula, data_inicio, data_cancelamento) values
 (1182, 1182, 2, null, 4, 'nova', 'ativa', null, '2025-12-02', '2025-12-03', null),
 (1183, 1183, 1, null, 5, 'nova', 'cancelada', 'inadimplencia', '2025-08-20', '2025-08-23', '2025-09-12'),
 (5183, 1183, 2, 1183, 4, 'troca_plano', 'ativa', null, '2025-09-13', '2025-09-13', null),
@@ -1086,7 +1085,7 @@ insert into matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id,
 (1377, 1377, 1, null, 2, 'nova', 'ativa', null, '2025-02-22', '2025-02-25', null),
 (1378, 1378, 2, null, 1, 'nova', 'ativa', null, '2025-01-14', '2025-01-16', null);
 
-insert into matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id, consultor_id, origem, status, motivo_cancelamento, data_matricula, data_inicio, data_cancelamento) values
+insert into academia.matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id, consultor_id, origem, status, motivo_cancelamento, data_matricula, data_inicio, data_cancelamento) values
 (1379, 1379, 1, null, 2, 'nova', 'ativa', null, '2025-01-07', '2025-01-08', null),
 (1380, 1380, 1, null, 2, 'nova', 'ativa', null, '2025-09-24', '2025-09-26', null),
 (1381, 1381, 1, null, 2, 'nova', 'ativa', null, '2025-09-10', '2025-09-12', null),
@@ -1288,7 +1287,7 @@ insert into matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id,
 (1571, 1571, 1, null, 4, 'nova', 'ativa', null, '2025-12-22', '2025-12-22', null),
 (1572, 1572, 2, null, 4, 'nova', 'ativa', null, '2025-05-19', '2025-05-19', null);
 
-insert into matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id, consultor_id, origem, status, motivo_cancelamento, data_matricula, data_inicio, data_cancelamento) values
+insert into academia.matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id, consultor_id, origem, status, motivo_cancelamento, data_matricula, data_inicio, data_cancelamento) values
 (1573, 1573, 1, null, 2, 'nova', 'ativa', null, '2025-11-13', '2025-11-14', null),
 (1574, 1574, 3, null, 4, 'nova', 'cancelada', 'mudanca_cidade', '2025-04-13', '2025-04-15', '2025-08-13'),
 (1575, 1575, 1, null, 1, 'nova', 'ativa', null, '2025-03-24', '2025-03-27', null),
@@ -1319,7 +1318,7 @@ insert into matriculas (matricula_id, aluno_id, plano_id, matricula_anterior_id,
 (1598, 1598, 3, null, 3, 'nova', 'ativa', null, '2025-03-26', '2025-03-29', null),
 (1599, 1599, 1, null, 3, 'nova', 'cancelada', 'mudanca_cidade', '2025-05-11', '2025-05-14', '2025-05-20');
 
-insert into eventos (evento_id, aluno_id, usuario_id, ocorrido_em, descricao) values
+insert into academia.eventos (evento_id, aluno_id, usuario_id, ocorrido_em, descricao) values
 (1, 7, 1, '2024-11-30 10:00:00', 'Matrícula #107 cancelada por inadimplência'),
 (2, 7, 1, '2025-04-08 14:02:00', 'Cadastro reativado automaticamente: nova matrícula registrada'),
 (3, 7, 5, '2025-04-08 14:02:01', 'Nova matrícula #108 registrada na recepção'),
@@ -1366,7 +1365,7 @@ create view academia.classificacao as
 with
 consultor_valido as (
     select consultor_id, nome
-    from consultores
+    from academia.consultores
     where not conta_sistema
 ),
 -- O log é texto livre: extrai o tipo do evento e os números de matrícula citados.
@@ -1383,7 +1382,7 @@ evento as (
         end                                                          as tipo,
         cast(substring(descricao from '#(\d+)') as integer)  as matricula_citada,
         cast(substring(descricao from 'pela matrícula #(\d+)') as integer) as matricula_destino
-    from eventos e
+    from academia.eventos e
 ),
 -- Eventos anteriores do mesmo aluno, na ordem em que o sistema gravou.
 evento_seq as (
@@ -1402,7 +1401,7 @@ matricula_nova as (
         1                                                 as prioridade,
         coalesce(c.data_inicio, c.data_matricula)           as data_referencia,
         c.consultor_id
-    from matriculas c
+    from academia.matriculas c
     join consultor_valido v using (consultor_id)
     where c.origem = 'nova'
       and (
@@ -1420,7 +1419,7 @@ retorno_aluno as (
         cast(s.ocorrido_em as date)                       as data_referencia,
         s.usuario_id                                      as consultor_id
     from evento_seq s
-    join matriculas c on c.matricula_id = s.matricula_citada
+    join academia.matriculas c on c.matricula_id = s.matricula_citada
     join consultor_valido v on v.consultor_id = s.usuario_id
     where s.tipo = 'matricula_adicionada'
       and s.tipo_anterior = 'cadastro_reativado'
@@ -1442,7 +1441,7 @@ recuperacao_troca_plano as (
       and m.matricula_citada = r.matricula_citada
       and m.ocorrido_em     > r.ocorrido_em
       and m.ocorrido_em    <= r.ocorrido_em + interval '10 days'
-    join matriculas c on c.matricula_id = m.matricula_destino
+    join academia.matriculas c on c.matricula_id = m.matricula_destino
     join consultor_valido v on v.consultor_id = m.usuario_id
     where r.tipo = 'cancelamento_revertido'
       and c.status = 'ativa'
@@ -1461,7 +1460,7 @@ recuperacao_renovacao as (
       and n.matricula_citada = r.matricula_citada
       and n.ocorrido_em     > r.ocorrido_em
       and n.ocorrido_em    <= r.ocorrido_em + interval '2 days'
-    join matriculas c on c.matricula_id = n.matricula_citada
+    join academia.matriculas c on c.matricula_id = n.matricula_citada
     join consultor_valido v on v.consultor_id = n.usuario_id
     where r.tipo = 'cancelamento_revertido'
       and c.status = 'ativa'
@@ -1488,7 +1487,7 @@ select
     p.valor,
     v.nome   as consultor
 from classificado k
-join matriculas c using (matricula_id)
-join planos p using (plano_id)
-join consultores v on v.consultor_id = k.consultor_id
+join academia.matriculas c using (matricula_id)
+join academia.planos p using (plano_id)
+join academia.consultores v on v.consultor_id = k.consultor_id
 where k.ordem = 1;
